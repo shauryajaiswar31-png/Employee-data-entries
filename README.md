@@ -4,6 +4,7 @@
 <style>
 table,th,td{
 border:1px solid blue;
+border:type=“2”
 }
 </style>
 </head>
