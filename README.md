@@ -26,7 +26,7 @@ border:1px solid blue;
 <td> India </td>
 </tr>
 <tr>
-<td> Ronal Mendel </td>
+<td> Ronald Mendel </td>
 <td> 40000 </td>
 <td> Brazil </td>
 </tr>
